@@ -1,0 +1,35 @@
+{
+  "name": "AI-Based Placement Prediction System",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "postCreateCommand": "docker compose up --build -d",
+  "forwardPorts": [5173, 8080, 5000, 3306],
+  "portsAttributes": {
+    "5173": {
+      "label": "Frontend (Vite)",
+      "onAutoForward": "openBrowser"
+    },
+    "8080": {
+      "label": "Backend (Spring Boot)"
+    },
+    "5000": {
+      "label": "ML Service (Flask)"
+    },
+    "3306": {
+      "label": "MySQL"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-azuretools.vscode-docker",
+        "redhat.java",
+        "vscjava.vscode-java-pack",
+        "ms-python.python",
+        "esbenp.prettier-vscode"
+      ]
+    }
+  }
+}

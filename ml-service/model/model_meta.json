@@ -1,0 +1,12 @@
+{
+  "features": [
+    "cgpa",
+    "aptitudeScore",
+    "communicationScore",
+    "internships",
+    "projects",
+    "hasBacklogs"
+  ],
+  "roc_auc": 0.9721080794798743,
+  "notes": "Synthetic dataset RandomForest + StandardScaler; for demo/interviews."
+}
